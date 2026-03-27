@@ -87,12 +87,14 @@ me.say_hi()
 
 ## GitHub Analytics
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=tara-rara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6AD3F7&icon_color=6AD3F7"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tara-rara&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6AD3F7"/>
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tara-rara&theme=tokyonight)
+
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tara-rara&theme=tokyonight"/>
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tara-rara&theme=tokyonight"/>
 
 <br>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=tara-rara&theme=tokyonight&hide_border=true&background=0D1117&stroke=6AD3F7&ring=6AD3F7&fire=FF6B6B&currStreakLabel=6AD3F7)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=tara-rara&theme=tokyonight&hide_border=true&background=1a1b27&stroke=70a5fd&ring=70a5fd&fire=bf91f3&currStreakLabel=70a5fd)
 
 ---
 
